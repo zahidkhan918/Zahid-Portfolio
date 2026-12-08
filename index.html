@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zahid Khan | Programmer & Content Creator</title>
+  
+  <!-- Google Fonts & FontAwesome Icons -->
+  <link rel="preconnect" href="https://accounts.google.com/SignOutOptions?hl=en&continue=https://www.google.com/search%3Fq%3Dgemini%2Bai%26oq%3D%26gs_lcrp%3DEgZjaHJvbWUqCQgAECMYJxjqAjIJCAAQIxgnGOoCMgkIARAjGCcY6gIyCQgCEC4YJxjqAjIJCAMQIxgnGOoCMgkIBBAjGCcY6gIyCQgFECMYJxjqAjIJCAYQIxgnGOoCMhIIBxAjGCcY6gIY8AUYngYYogfSAQoyNzIxNzNqMGo3qAIIsAIB8QVFfKc4wY43lvEFRXynOMGON5Y%26sourceid%3Dchrome%26source%3Dchrome.ob%26ie%3DUTF-8&ec=futura_srp_og_si_72236_p">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>Zahid Khan<span class="logo-bracket"> /&gt;</span>
+      </a>
+
+      <div class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects & Videos</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-code"></i> Programmer &amp; Content Creator
+        </div>
+        <h1 class="hero-title">
+          Building Systems &amp; Teaching Code as <span class="gradient-text">Zahid Khan</span>
+        </h1>
+        <p class="hero-subtitle">
+          Specializing in low-level systems programming in <strong>C/C++</strong>, backend development &amp; automation with <strong>Python</strong>, and empowering developers through modern tech tutorials on <strong>YouTube</strong>.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-laptop-code"></i> View Projects
+          </a>
+          <a href="https://www.youtube.com/@Learn-with-ZAH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fa-brands fa-youtube"></i> Watch YouTube
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="code-header">
+            <div class="code-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="code-title">zahid_profile.cpp</span>
+          </div>
+          <div class="code-body">
+            <pre><code><span class="keyword">#include</span> <span class="string">&lt;iostream&gt;</span>
+<span class="keyword">#include</span> <span class="string">&lt;vector&gt;</span>
+
+<span class="keyword">class</span> <span class="class-name">Developer</span> {
+<span class="keyword">public:</span>
+    std::string name = <span class="string">"Zahid Khan"</span>;
+    std::vector&lt;std::string&gt; languages = {
+        <span class="string">"C"</span>, <span class="string">"C++"</span>, <span class="string">"Python"</span>
+    };
+    
+    <span class="keyword">void</span> <span class="function">createContent</span>() {
+        std::cout &lt;&lt; <span class="string">"Sharing Code &amp; Knowledge!"</span>;
+    }
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Me</h2>
+        <div class="underline"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Passionate Software Engineer &amp; Educator</h3>
+          <p>
+            Hello! I'm <strong>Zahid Khan</strong>, a dedicated software developer and content creator passionate about low-level system efficiency and clean high-level scripting.
+          </p>
+          <p>
+            With strong roots in <strong>C and C++</strong>, I enjoy diving deep into memory management, data structures, and high-performance algorithms. On the other hand, my work with <strong>Python</strong> allows me to quickly prototype ideas, build automation scripts, and engineer robust backends.
+          </p>
+          <p>
+            Through my <strong>YouTube channel</strong>, I simplify complex computer science concepts, review code architecture, and teach programming to thousands of aspiring developers worldwide.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">3+</div>
+              <div class="stat-label">Core Languages</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">Tech</div>
+              <div class="stat-label">Content Creator</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards">
+          <div class="glass-card">
+            <div class="card-icon"><i class="fa-solid fa-terminal"></i></div>
+            <h4>Systems &amp; Logic</h4>
+            <p>Constructing optimized algorithms and native executable applications in C and C++.</p>
+          </div>
+          <div class="glass-card">
+            <div class="card-icon"><i class="fa-brands fa-python"></i></div>
+            <h4>Scripting &amp; Automation</h4>
+            <p>Leveraging Python for rapid application development, scraping, and workflow automation.</p>
+          </div>
+          <div class="glass-card">
+            <div class="card-icon"><i class="fa-brands fa-youtube"></i></div>
+            <h4>Tech Educator</h4>
+            <p>Creating tutorials, coding breakdowns, and video guides for modern developers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Showcase -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-title">
+        <h2>Technical Skills</h2>
+        <div class="underline"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+          <h3>Python</h3>
+          <p>Automation, Web Scraping, Data Structures &amp; Backend Scripting.</p>
+          <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>C Programming</h3>
+          <p>Memory Management, Pointers, Operating Systems &amp; Low-level Logic.</p>
+          <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>C++</h3>
+          <p>Object-Oriented Programming, STL, Algorithms &amp; Performance Control.</p>
+          <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <h3>HTML5 / CSS3</h3>
+          <p>Semantic Layouts, Modern Flexbox/Grid, and Responsive Design.</p>
+          <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <h3>JavaScript</h3>
+          <p>DOM Manipulation, Dynamic Web Interfaces, and Interactive Features.</p>
+          <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-video"></i></div>
+          <h3>Content Creation</h3>
+          <p>Video Editing, Scripting Tutorials &amp; Technical Communication on YouTube.</p>
+          <div class="skill-bar"><div class="skill-progress" style="width: 92%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects & YouTube Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-title">
+        <h2>Projects &amp; Videos</h2>
+        <div class="underline"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project Item 1 -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-type"><i class="fa-solid fa-folder-open"></i> Python App</div>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link"><i class="fa-brands fa-github"></i></a>
+          </div>
+          <h3>Python Automation Tool</h3>
+          <p>A multi-threaded automation tool built in Python for handling file management, batch tasks, and automated reporting.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">CLI</span>
+            <span class="tag">Automation</span>
+          </div>
+        </div>
+
+        <!-- Project Item 2 -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-type"><i class="fa-solid fa-folder-open"></i> System Software</div>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link"><i class="fa-brands fa-github"></i></a>
+          </div>
+          <h3>Custom C++ Game Engine Core</h3>
+          <p>A lightweight 2D graphics rendering engine core written using C++ and modern Object-Oriented paradigms.</p>
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">OOP</span>
+            <span class="tag">Graphics</span>
+          </div>
+        </div>
+
+        <!-- Project Item 3 -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-type"><i class="fa-solid fa-folder-open"></i> Data Structures</div>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link"><i class="fa-brands fa-github"></i></a>
+          </div>
+          <h3>High-Performance C Library</h3>
+          <p>A standard custom memory manager and optimized data structure library built natively in C.</p>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">Pointers</span>
+            <span class="tag">Algorithms</span>
+          </div>
+        </div>
+
+        <!-- YouTube Video 1 -->
+        <div class="project-card yt-card">
+          <div class="project-header">
+            <div class="project-type yt-type"><i class="fa-brands fa-youtube"></i> YouTube Video</div>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="github-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+          <h3>C++ Pointers Explained In 10 Minutes</h3>
+          <p>A comprehensive visual guide simplifying pointers, references, and memory allocation in modern C++.</p>
+          <div class="tags">
+            <span class="tag">Tutorial</span>
+            <span class="tag">C++</span>
+            <span class="tag">YouTube</span>
+          </div>
+        </div>
+
+        <!-- YouTube Video 2 -->
+        <div class="project-card yt-card">
+          <div class="project-header">
+            <div class="project-type yt-type"><i class="fa-brands fa-youtube"></i> YouTube Video</div>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="github-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+          <h3>Python vs C++ Performance Breakdown</h3>
+          <p>Comparing execution speed, memory footprint, and implementation details between Python and C++.</p>
+          <div class="tags">
+            <span class="tag">Benchmark</span>
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+          </div>
+        </div>
+
+        <!-- YouTube Video 3 -->
+        <div class="project-card yt-card">
+          <div class="project-header">
+            <div class="project-type yt-type"><i class="fa-brands fa-youtube"></i> YouTube Video</div>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="github-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+          <h3>Build A Complete CLI App in C</h3>
+          <p>Step-by-step programming tutorial on building a fully functional terminal dashboard in C.</p>
+          <div class="tags">
+            <span class="tag">Project</span>
+            <span class="tag">C</span>
+            <span class="tag">Coding Tutorial</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Get In Touch</h2>
+        <div class="underline"></div>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Let's Collaborate!</h3>
+          <p>
+            Have a question, a project idea, or want to collaborate on YouTube videos or software development? Send me a message!
+          </p>
+
+          <div class="contact-links">
+            <a href="" target="_blank" rel="noopener noreferrer" class="social-btn">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/zahid-khan-907b84446/" target="_blank" rel="noopener noreferrer" class="social-btn">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://www.youtube.com/@Learn-with-ZAH" target="_blank" rel="noopener noreferrer" class="social-btn yt">
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Zahid Khan. Built with HTML, CSS, &amp; JavaScript.</p>
+      <div class="footer-socials">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
